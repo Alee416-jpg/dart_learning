@@ -4,8 +4,13 @@
     <file url="file://$PROJECT_DIR$/cal.dart" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/f1.dart" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/fact.dart" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/indouble.dart" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/innumber.dart" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/name.dart" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/operator.dart" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/person.dart" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/prime.dart" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/string.dart" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/swap_two_variables.dart" charset="UTF-8" />
   </component>
 </project>
