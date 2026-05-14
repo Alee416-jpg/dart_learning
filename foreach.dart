@@ -7,7 +7,7 @@ void main(){
 
   print("Total is $total.");
 
-  double avg = total / (numbers.length);
+  double avg = totalame / (numbers.length);
 
   print("Average is $avg.");
 
