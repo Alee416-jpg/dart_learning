@@ -11,4 +11,4 @@ void main(){
 
   print("Average is $avg.");
 
-}
+}echo
