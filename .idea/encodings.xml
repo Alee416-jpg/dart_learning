@@ -1,10 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/Camera.dart" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/OOP_TEST/gender.dart" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/OOP_TEST/houses.dart" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/OOP_TEST/lap.dart" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/TEST_DART/OOP_DART/rect.dart" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/TEST_DART/OOP_DART/simple.dart" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/TEST_DART/calculator.dart" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/TEST_DART/const.dart" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/TEST_DART/fruits.dart" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/TEST_DART/house.dart" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/TEST_DART/interest.dart" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/TEST_DART/lap.dart" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/TEST_DART/mul.dart" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/TEST_DART/names.dart" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/TEST_DART/revers.dart" charset="UTF-8" />
